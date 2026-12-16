@@ -99,7 +99,7 @@ Mercado Pago) las hice yo.
 El código de producción es privado. Si sos reclutador o reclutadora y querés revisarlo, escribime y te doy
 acceso de lectura por un tiempo.
 
-**Contacto:** [GitHub @Nahumanas](https://github.com/Nahumanas)
+**Contacto:** [LinkedIn](https://www.linkedin.com/in/nahuel-lautaro-mansilla-astudillo-818857375/) · [GitHub @Nahumanas](https://github.com/Nahumanas)
 
 ---
 
